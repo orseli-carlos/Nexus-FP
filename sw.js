@@ -3,13 +3,14 @@
  * Mantém o aplicativo acessível sem internet e ignora chamadas do Google Apps Script
  * para não interferir na sincronização com o Google Drive.
  */
-
-const CACHE_NAME = 'nexus-fp-cache-v1';
+const CACHE_NAME = 'nexus-fp-cache-v3';
 const CORE_ASSETS = [
   './',
   './index.html',
   './manifest.webmanifest',
-  './icon.svg'
+  './icon.svg',
+  './icon-192.png',
+  './icon-512.png'
 ];
 
 // Instalação: pré-carrega os arquivos essenciais no cache
