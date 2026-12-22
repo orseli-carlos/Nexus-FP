@@ -1,0 +1,19 @@
+{
+  "name": "NEXUS FP // Finanças Pessoais",
+  "short_name": "NEXUS FP",
+  "description": "Controle financeiro pessoal offline-first com sincronização no Google Drive.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#E6ECEF",
+  "theme_color": "#003049",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
